@@ -8,7 +8,7 @@ templates = Jinja2Templates(directory="templates")
 #Root route
 @app.get("/")
 def read_root(request: Request):
-    return templates.TemplateResponse("index.html", {"request": request})
+    return templates.TemplateResponse(request,"index.html")
 
 @app.get("/items/")
 def items():
