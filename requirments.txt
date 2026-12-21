@@ -1,7 +1,0 @@
-jinja2
-fastapi
-psycopg[binary]
-pydantic
-sqlalchemy
-python-dotenv
-uvicorn
